@@ -10,6 +10,11 @@ Each step is shown two ways: the **Azure Portal** (click-through) and the **Azur
 
 ---
 
+[![Watch the walkthrough](https://img.shields.io/badge/Watch%20the%20walkthrough-Loom-625DF5?style=for-the-badge&logo=loom&logoColor=white)](https://www.loom.com/share/8be67ecf1b31452081cf053ea149ca58) <-- Click Here!
+
+
+---
+
 ## 1. Objective
 
 Build a 2-tier IaaS environment: a VNet with a public subnet for a web server and a private subnet for a database server. Use NSGs so the database server is unreachable from the internet and accepts traffic only from the web subnet. Validate the design by connecting to the database server through the web server.
